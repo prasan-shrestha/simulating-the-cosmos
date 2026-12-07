@@ -1,11 +1,15 @@
 # Simulating the Cosmos
+
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24912901.svg)](https://doi.org/10.5281/zenodo.24912901)
+
 ### A Physical Model for Verifying the Exoplanet Transit Detection Method
 
 **Developed by Prasan Shrestha | Nepal**
 
-Presented at MILSET Expo-Sciences Europe 2026,
-Mantua, Italy | October 18–23, 2026
+Showcased at national and international science events
+through opportunities provided by the Nepal Astronomical
+Society (NASO), including MILSET Expo-Sciences Europe 2026
+in Mantua, Italy.
 
 ![Completed Model](photographs/final-model.jpg)
 
@@ -71,11 +75,47 @@ The documentation includes scientific background,
 mechanical design, electronics, software, construction
 instructions, demonstration readings and limitations.
 
-## International Exhibition
+## National and International Exhibitions
 
-The project was presented at MILSET Expo-Sciences
-Europe 2026 in Mantua, Italy, representing Nepal
-through the Nepal Astronomical Society (NASO).
+The Nepal Astronomical Society (NASO) provided opportunities
+to showcase the project at both national and international
+platforms, promoting astronomy education, hands-on learning
+and science communication.
+
+### International Exhibition
+
+**MILSET Expo-Sciences Europe 2026 (ESE 2026)**
+
+- Date: October 18–23, 2026
+- Venue: PalaUnical, Mantua, Italy
+- Activity: Project exhibition and demonstration
+
+The project was presented internationally, representing
+Nepal through the Nepal Astronomical Society (NASO).
+
+### National Exhibitions
+
+**Talk Program on Astronomy Olympiad in Nepal**
+
+- Date: October 28, 2026
+- Venue: Russian House, Kathmandu, Nepal
+- Organizer: Nepal Astronomical Society (NASO)
+- Activity: Project demonstration
+
+**World Science Day for Peace and Development**
+
+- Date: November 24, 2026
+- Venue: Russian House, Kathmandu, Nepal
+- Organizers: Nepal Astronomical Society (NASO),
+  Russian House in Kathmandu, and Nepal Russia
+  Science & Technology Society
+- Theme: Science Communication: Building bridges
+  through knowledge and dialogue
+- Activity: Project demonstration
+
+These exhibitions provided opportunities to demonstrate
+the physical model, communicate astronomical concepts
+and engage with diverse audiences.
 
 ## Educational Objectives
 
@@ -97,7 +137,9 @@ through the Nepal Astronomical Society (NASO).
   and fabrication of 3D-printed components.
 
 - **Nepal Astronomical Society (NASO):**
-  International exhibition participation and support.
+  Providing national and international opportunities
+  for project exhibitions, demonstrations and
+  science communication.
 
 ## Limitations
 
