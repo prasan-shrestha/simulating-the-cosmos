@@ -1,5 +1,5 @@
 # Simulating the Cosmos
-
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24912901.svg)](https://doi.org/10.5281/zenodo.24912901)
 ### A Physical Model for Verifying the Exoplanet Transit Detection Method
 
 **Developed by Prasan Shrestha | Nepal**
